@@ -14,7 +14,8 @@ This template demonstrates how to build an AI-powered chat interface using Cloud
 - Easy customization of models and system prompts
 - Support for AI Gateway integration
 - Clean, responsive UI that works on mobile and desktop
-🌐 Live Demo: https://llm-chat-app-template.bandhavya06.workers.dev/
+
+🌐 Live Demo:https://llm-chat-app-template.bandhavya06.workers.dev/
 
 ## Features
 
